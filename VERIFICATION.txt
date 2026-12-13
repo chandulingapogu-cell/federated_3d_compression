@@ -1,0 +1,27 @@
+Executed checks in build environment
+Python: 3.13.5
+PyTorch: 2.10.0+cpu
+NumPy: 2.3.5
+scikit-image: 0.26.0
+
+PASS: 12 rounds, 3 simulated clients, 2 local epochs, synthetic dataset; best validation checkpoint saved.
+PASS: evaluation on 36 held-out synthetic volumes.
+PASS: 6 automated pytest tests.
+PASS: command-line compression and decompression.
+PASS: Python compileall for application and modules.
+NOT RUN: Streamlit browser UI (dependency unavailable); real CT download/training (network unavailable).
+
+Measured test summary:
+{
+  "mse": 0.0034543395897952555,
+  "psnr_db": 25.237890817476384,
+  "ssim": 0.7335178875035921,
+  "raw_bytes": 21952.0,
+  "compressed_bytes": 416.0,
+  "ratio": 52.86935423701866,
+  "bits_per_voxel": 0.15160349854227406,
+  "samples": 36,
+  "training_dataset": "synthetic",
+  "evaluation_dataset": "synthetic",
+  "checkpoint_round": 12
+}

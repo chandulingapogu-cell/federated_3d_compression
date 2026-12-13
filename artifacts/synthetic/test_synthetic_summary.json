@@ -1,0 +1,13 @@
+{
+  "mse": 0.0034543395897952555,
+  "psnr_db": 25.237890817476384,
+  "ssim": 0.7335178875035921,
+  "raw_bytes": 21952.0,
+  "compressed_bytes": 416.0,
+  "ratio": 52.86935423701866,
+  "bits_per_voxel": 0.15160349854227406,
+  "samples": 36,
+  "training_dataset": "synthetic",
+  "evaluation_dataset": "synthetic",
+  "checkpoint_round": 12
+}
